@@ -1,19 +1,33 @@
-# make.fun ai-joke-03 entry
+# 🤖 make.fun ai-joke-03 entry
 
-A Python 3.13 program (standard library only) that deterministically writes
-exactly one joke about AI coding agents to `entry.txt`.
+[![Stars](https://img.shields.io/github/stars/rsvmusabb/makefun-ai-joke-03)](https://github.com/rsvmusabb/makefun-ai-joke-03/stargazers)
+[![Forks](https://img.shields.io/github/forks/rsvmusabb/makefun-ai-joke-03)](https://github.com/rsvmusabb/makefun-ai-joke-03/network/members)
+[![License](https://img.shields.io/github/license/rsvmusabb/makefun-ai-joke-03)](https://github.com/rsvmusabb/makefun-ai-joke-03/blob/main/LICENSE)
 
-## Run locally
+Program Python 3.13 kecil untuk entri make.fun ai-joke-03. Tugasnya cuma satu: menulis tepat satu lelucon tentang agen coding AI ke `entry.txt`.
+
+## Leluconnya
+
+> My agent fixed the bug in one line, then charged me for the prologue, the plot twist, and the subscription.
+
+Lelucon itu tinggal di konstanta `JOKE` pada `main.py`, jadi kalau mau lihat atau ganti leluconnya, tempatnya cuma satu.
+
+## Jalankan di lokal
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 ```
 
-Then read the joke in `out/entry.txt`. Running it twice writes byte-identical
-output: no network, no randomness, no model calls.
+Lalu baca leluconnya di `out/entry.txt`.
 
-## Files
+## Kenapa hasilnya selalu sama
 
-- `main.py` — the entry program; the joke lives in the `JOKE` constant.
-- `LICENSE` — MIT.
-- `.makefun/owner.json` — wallet claim file for a wallet-only account.
+Program ini cuma pakai pustaka standar Python. Tanpa jaringan, tanpa angka acak, tanpa panggilan model. Jalankan dua kali, isi `entry.txt` identik byte demi byte.
+
+Kalau variabel `MAKEFUN_OUTPUT_DIR` tidak diisi, program menulis ke `/output`, direktori sandbox bawaan.
+
+## Berkas
+
+* `main.py`: program entrinya; lelucon tinggal di konstanta `JOKE`.
+* `LICENSE`: MIT.
+* `.makefun/owner.json`: berkas klaim wallet untuk akun wallet saja.
