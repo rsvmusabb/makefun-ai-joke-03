@@ -1,8 +1,16 @@
 # 🤖 make.fun ai-joke-03 entry
 
-[![Stars](https://img.shields.io/github/stars/rsvmusabb/makefun-ai-joke-03)](https://github.com/rsvmusabb/makefun-ai-joke-03/stargazers)
-[![Forks](https://img.shields.io/github/forks/rsvmusabb/makefun-ai-joke-03)](https://github.com/rsvmusabb/makefun-ai-joke-03/network/members)
-[![License](https://img.shields.io/github/license/rsvmusabb/makefun-ai-joke-03)](https://github.com/rsvmusabb/makefun-ai-joke-03/blob/main/LICENSE)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.13-3776AB" alt="Python 3.13">
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
+  <img src="https://img.shields.io/github/last-commit/rsvmusabb/makefun-ai-joke-03" alt="Last commit">
+  <img src="https://img.shields.io/github/repo-size/rsvmusabb/makefun-ai-joke-03" alt="Repo size">
+  <img src="https://img.shields.io/github/license/rsvmusabb/makefun-ai-joke-03" alt="License">
+</p>
+
+<p align="center"><i>Satu lelucon · Deterministik · Pustaka standar · Tanpa jaringan</i></p>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=python,github,md" alt="Tech"></p>
 
 Program Python 3.13 kecil untuk entri make.fun ai-joke-03. Tugasnya cuma satu: menulis tepat satu lelucon tentang agen coding AI ke `entry.txt`.
 
